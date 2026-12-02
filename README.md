@@ -1,5 +1,7 @@
 # St. Thomas Aquinas, The Summa Contra Gentiles (English Dominican translation, 1923–1929): a corrected text from the scans
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24762095.svg)](https://doi.org/10.5281/zenodo.24762095)
+
 The whole *Summa Contra Gentiles* of St. Thomas Aquinas, all four Books, in the literal translation by the English Dominican Fathers. As far as could be found, this is the first searchable, corrected text of this translation online.
 
 Prepared by Andrew McAlorum ([ORCID 0009-0001-0877-2043](https://orcid.org/0009-0001-0877-2043)) for [Way of Saints](https://wayofsaints.com), where it can be read a chapter at a time.
@@ -87,7 +89,7 @@ This is a rough upper bound on the errors: it also counts British spellings, old
 
 ## How to cite
 
-Use "Cite this repository" on GitHub, or the DOI on the release's Zenodo page. Please cite the original book as
+Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762095](https://doi.org/10.5281/zenodo.24762095), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762096](https://doi.org/10.5281/zenodo.24762096)). Please cite the original book as
 well, as given under Source.
 
 ## Corrections
