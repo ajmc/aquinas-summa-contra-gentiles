@@ -87,6 +87,11 @@ This is a rough upper bound on the errors: it also counts British spellings, old
 - **Page numbers are not recorded.**
 - The Third Book, Part II and the Fourth Book rest on a single scan each. A second scan (HathiTrust has both) would remove more errors.
 
+## Versions
+
+- **v0.2** (December 2026): 7 footnotes that had run into the text as paragraphs of bare citations were removed, and any sentence a note split across a page was joined again; 6 spots where a note or a running head was glued into a sentence were corrected from the other scans' reading.
+- **v0.1** (December 2026): first release.
+
 ## How to cite
 
 Use "Cite this repository" on GitHub, or the DOI [10.5281/zenodo.24762095](https://doi.org/10.5281/zenodo.24762095), which always leads to the latest version (this first release, v0.1, is [10.5281/zenodo.24762096](https://doi.org/10.5281/zenodo.24762096)). Please cite the original book as
